@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Theme Switcher</title>
+  <script>
+    const theme = localStorage.getItem("theme");
+    if (theme) {
+      document.documentElement.setAttribute("data-theme", theme);
+    }
+  </script>
+
+  <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+<div class="toggle" id="toggle">X</div>
+
+<h1>🌍 Công nghệ AI đang thay đổi thế giới</h1>
+
+<p>
+  Trí tuệ nhân tạo (AI) đang phát triển mạnh mẽ và ảnh hưởng đến nhiều lĩnh vực.
+</p>
+
+<img src="https://picsum.photos/400/200" alt="ảnh minh hoạ">
+
+<script src="index.js"></script>
+</body>
+</html>

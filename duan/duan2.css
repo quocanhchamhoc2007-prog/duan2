@@ -1,0 +1,97 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #0a0a0c; 
+    background-image: radial-gradient(circle at top, #1a1a2e 0%, #0a0a0c 60%);
+    color: #ffffff;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    text-align: center;
+    width: 100%;
+    max-width: 600px;
+    padding: 20px;
+}
+.main-title {
+    font-size: 3rem;
+    letter-spacing: 5px;
+    font-weight: 800;
+    margin-bottom: 10px;
+    opacity: 0.9;
+}
+
+.sub-title {
+    font-size: 1.2rem;
+    font-weight: 500;
+    margin-bottom: 50px;
+    color: #ccc;
+}
+.card {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 40px;
+    backdrop-filter: blur(10px); /* Hiệu ứng kính mờ */
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+}
+
+.card-header {
+    font-size: 0.75rem;
+    color: #666;
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.dot {
+    height: 8px;
+    width: 8px;
+    background-color: #4caf50;
+    border-radius: 50%;
+    display: inline-block;
+    margin-right: 10px;
+    box-shadow: 0 0 10px #4caf50;
+}
+.button-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.btn {
+    border: none;
+    border-radius: 10px;
+    padding: 15px 25px;
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    cursor: pointer;
+    transition: transform 0.2s, filter 0.2s;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.2);
+}
+
+.btn .material-symbols-outlined {
+    font-size: 20px;
+}
+.btn-success { background-color: rgba(27, 54, 34, 0.8); border: 1px solid #2e7d32; color: #4caf50; }
+.btn-error   { background-color: rgba(62, 31, 31, 0.8); border: 1px solid #d32f2f; color: #f44336; }
+.btn-info    { background-color: rgba(30, 41, 59, 0.8); border: 1px solid #0288d1; color: #03a9f4; }
+.btn-warning { background-color: rgba(69, 56, 16, 0.8); border: 1px solid #f57c00; color: #ff9800; }
